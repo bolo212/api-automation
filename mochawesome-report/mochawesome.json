@@ -1,0 +1,157 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 4,
+    "passes": 4,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-10-21T14:39:49.519Z",
+    "end": "2025-10-21T14:39:49.612Z",
+    "duration": 93,
+    "testsRegistered": 4,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "6b491dd9-6128-4bc3-96b3-623e8855bf27",
+      "title": "",
+      "fullFile": "D:\\API-automation\\test\\reqrest.js",
+      "file": "\\test\\reqrest.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "9cbd141d-3e47-4a00-88ab-e5f1bc4ee37f",
+          "title": "API Automation Reqres.in",
+          "fullFile": "D:\\API-automation\\test\\reqrest.js",
+          "file": "\\test\\reqrest.js",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "GET List Users",
+              "fullTitle": "API Automation Reqres.in GET List Users",
+              "timedOut": false,
+              "duration": 31,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "const response = await api.get('/users?page=2');\nassert.strictEqual(response.status, 200);",
+              "err": {},
+              "uuid": "421efbc7-2828-4d8a-83fb-52f887780904",
+              "parentUUID": "9cbd141d-3e47-4a00-88ab-e5f1bc4ee37f",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "POST Create User",
+              "fullTitle": "API Automation Reqres.in POST Create User",
+              "timedOut": false,
+              "duration": 25,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "const response = await api.post('/users', { name: \"morpheus\", job: \"leader\" });\nassert.strictEqual(response.status, 201);",
+              "err": {},
+              "uuid": "1a76defd-b72c-4ab4-b4b3-e8f9d8aaea18",
+              "parentUUID": "9cbd141d-3e47-4a00-88ab-e5f1bc4ee37f",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "PATCH Update User",
+              "fullTitle": "API Automation Reqres.in PATCH Update User",
+              "timedOut": false,
+              "duration": 18,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "const response = await api.patch('/users/2', { name: \"neo\", job: \"the one\" });\nassert.strictEqual(response.status, 200);",
+              "err": {},
+              "uuid": "8c280aad-569f-40f9-9f33-95dd166e5293",
+              "parentUUID": "9cbd141d-3e47-4a00-88ab-e5f1bc4ee37f",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "DELETE User",
+              "fullTitle": "API Automation Reqres.in DELETE User",
+              "timedOut": false,
+              "duration": 13,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "const response = await api.delete('/users/2');\nassert.strictEqual(response.status, 204);",
+              "err": {},
+              "uuid": "7a51eb9c-77e3-4b47-acbf-37491255b2d4",
+              "parentUUID": "9cbd141d-3e47-4a00-88ab-e5f1bc4ee37f",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "421efbc7-2828-4d8a-83fb-52f887780904",
+            "1a76defd-b72c-4ab4-b4b3-e8f9d8aaea18",
+            "8c280aad-569f-40f9-9f33-95dd166e5293",
+            "7a51eb9c-77e3-4b47-acbf-37491255b2d4"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 87,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "11.7.4"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": null,
+      "version": "6.3.0"
+    }
+  }
+}
